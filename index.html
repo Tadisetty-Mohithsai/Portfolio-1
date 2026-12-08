@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Tadisetty Mohith Sai — Computer Science Engineering student and aspiring software developer." />
+  <title>Tadisetty Mohith Sai | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home"><span class="brand-mark">M</span><span>mohith<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Let's talk <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+        <p class="intro-line">Hello, I'm</p>
+        <h1>Tadisetty<br><span class="gradient-text">Mohith Sai.</span></h1>
+        <h2 class="hero-role">Cloud Native Developer <span class="role-divider">/</span> DevOps Enthusiast</h2>
+        <p class="hero-description">I build full-stack and cloud-native applications with React, Python, Docker, Kubernetes, and CI/CD workflows — turning ideas into reliable, deployable software.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-down-right"></i></a>
+          <a class="button button-ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=2420030723cse%40gmail.com&su=Portfolio%20Enquiry%20-%20Mohith%20Sai&body=Hello%20Mohith%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20an%20opportunity.%0A%0ARegards%2C" target="_blank" rel="noopener noreferrer">Email me <i data-lucide="mail"></i></a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/Tadisetty-Mohithsai" target="_blank" rel="noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="https://leetcode.com/u/Mohit_2020/" target="_blank" rel="noreferrer" aria-label="LeetCode"><i data-lucide="code-2"></i></a>
+          <a href="https://www.codechef.com/users/slow_pine_80" target="_blank" rel="noreferrer" aria-label="CodeChef"><i data-lucide="terminal"></i></a>
+          <span class="social-caption">Find me online</span>
+        </div>
+      </div>
+      <div class="hero-visual" id="heroVisual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="scene-grid" aria-hidden="true"></div>
+        <div class="tech-orb orb-docker"><i data-lucide="container"></i><span>DOCKER</span></div>
+        <div class="tech-orb orb-k8s"><i data-lucide="network"></i><span>KUBERNETES</span></div>
+        <div class="tech-orb orb-cloud"><i data-lucide="cloud"></i><span>CLOUD</span></div>
+        <div class="hero-card" id="heroCard">
+          <div class="card-top"><span>DEVELOPER PROFILE</span><span class="card-dots">•••</span></div>
+          <div class="avatar"><img src="assets/mohith-profile.jpeg" alt="Mohith Sai profile photo"><span class="avatar-spark">✳</span></div>
+          <h3>Building. Learning.<br><span>Improving.</span></h3>
+          <p>Curious mind. Practical builder.</p>
+          <div class="mini-stats"><div><strong>8.33</strong><small>CGPA</small></div><div><strong>2028</strong><small>GRADUATION</small></div><div><strong>3</strong><small>LANGUAGES</small></div></div>
+          <div class="floating-chip chip-code"><i data-lucide="code"></i> Clean code</div>
+          <div class="floating-chip chip-bulb"><i data-lucide="lightbulb"></i> New ideas</div>
+          <div class="floating-chip chip-cloud"><i data-lucide="cloud"></i> Cloud native</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-kicker">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">my journey.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-lead"><span class="quote-mark">“</span><p>Motivated and detail-oriented Computer Science Engineering student passionate about software development, frontend technologies, and problem-solving.</p></div>
+        <div class="about-detail"><p>I'm currently pursuing my B.Tech in Computer Science and Engineering at Koneru Lakshmaiah Education Foundation. I work across frontend and backend development and have built projects using Docker, Kubernetes, Helm, GitHub Actions, PostgreSQL, Prometheus, and Grafana.</p><p>I value quick learning, teamwork, and thoughtful problem-solving. I'm looking forward to opportunities where I can contribute, learn from experienced developers, and grow as an engineer.</p>
+          <div class="about-tags"><span>Problem solver</span><span>Quick learner</span><span>Team player</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills I bring <span class="gradient-text">to the table.</span></h2><p class="section-subtitle">The languages, tools, and concepts I use to turn ideas into working applications.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card tilt-card"><div class="skill-icon"><i data-lucide="braces"></i></div><h3>Programming</h3><div class="skill-pills"><span>Java</span><span>Python</span><span>C</span></div></article>
+          <article class="skill-card tilt-card"><div class="skill-icon"><i data-lucide="panels-top-left"></i></div><h3>Frontend</h3><div class="skill-pills"><span>HTML</span><span>CSS</span><span>React</span><span>Vite</span></div></article>
+          <article class="skill-card tilt-card"><div class="skill-icon"><i data-lucide="layers"></i></div><h3>Libraries & Frameworks</h3><div class="skill-pills"><span>Node.js</span><span>Express</span><span>FastAPI</span><span>Flask</span></div></article>
+          <article class="skill-card tilt-card"><div class="skill-icon"><i data-lucide="workflow"></i></div><h3>Core Concepts</h3><div class="skill-pills"><span>OOP</span><span>GUI Development</span><span>Data Structures</span><span>Problem Solving</span></div></article>
+          <article class="skill-card tilt-card"><div class="skill-icon"><i data-lucide="terminal-square"></i></div><h3>Tools & Platforms</h3><div class="skill-pills"><span>Git</span><span>GitHub</span><span>Docker</span><span>Kubernetes</span><span>Helm</span><span>GitHub Actions</span><span>Prometheus</span><span>Grafana</span></div></article>
+          <article class="skill-card skill-note tilt-card"><div class="note-symbol">✳</div><h3>Always learning</h3><p>I enjoy exploring new technologies and improving my skills through hands-on projects.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-gallery-section" id="projects">
+      <div class="container gallery-heading">
+        <p class="section-kicker">03 / SELECTED WORK</p>
+        <h2>Built with curiosity.<br><span class="gradient-text">Designed to solve.</span></h2>
+        <p class="section-subtitle">Explore my projects in a 3D gallery. Drag, scroll, or select a project to bring it into focus.</p>
+      </div>
+      <div class="gallery-shell" aria-label="3D project gallery">
+        <div class="gallery-vignette"></div><div class="gallery-floor"></div>
+        <div class="gallery-track" id="projectTrack">
+          <button class="gallery-card" data-project="eventsphere" aria-label="View EventSphere project"><span class="gallery-frame"><span class="cover cover-events"><img class="cover-art" src="assets/eventsphere-cover.jpg" alt="" loading="lazy"><span class="cover-kicker">CLOUD-NATIVE PLATFORM</span><i data-lucide="calendar-check"></i><b>EVENT<br>SPHERE</b><small>DISCOVER · BOOK · CHECK IN</small></span></span><span class="gallery-caption"><b>01 / EventSphere</b><small>Event management & ticketing</small></span></button>
+          <button class="gallery-card" data-project="tenantshield" aria-label="View TenantShield project"><span class="gallery-frame"><span class="cover cover-tenant"><img class="cover-art" src="assets/tenantshield-cover.jpg" alt="" loading="lazy"><span class="cover-kicker">SECURE DATA ACCESS</span><i data-lucide="shield-check"></i><b>TENANT<br>SHIELD</b><small>MULTI-TENANT · RBAC</small></span></span><span class="gallery-caption"><b>02 / TenantShield</b><small>Multi-tenant authorization</small></span></button>
+          <button class="gallery-card" data-project="cinematch" aria-label="View CineMatch AI project"><span class="gallery-frame"><span class="cover cover-cinema"><img class="cover-art" src="assets/cinematch-cover.jpg" alt="" loading="lazy"><span class="cover-kicker">MOVIES & SERIES</span><i data-lucide="clapperboard"></i><b>CINE<br>MATCH</b><small>FIND YOUR NEXT STORY</small></span></span><span class="gallery-caption"><b>03 / CineMatch AI</b><small>Movie & TV discovery</small></span></button>
+          <button class="gallery-card" data-project="syntaxai" aria-label="View SyntaxAI project"><span class="gallery-frame"><span class="cover cover-syntax"><img class="cover-art" src="assets/syntaxai-cover.jpg" alt="" loading="lazy"><span class="cover-kicker">LOCAL AI DEVELOPER TOOL</span><i data-lucide="braces"></i><b>SYNTAX<br>AI</b><small>ANALYZE · REPAIR · VALIDATE</small></span></span><span class="gallery-caption"><b>04 / SyntaxAI</b><small>Python syntax correction</small></span></button>
+          <button class="gallery-card" data-project="music" aria-label="View Music Player project"><span class="gallery-frame"><span class="cover cover-music"><img class="cover-art" src="assets/music-cover.jpg" alt="" loading="lazy"><span class="cover-kicker">DESKTOP APPLICATION</span><i data-lucide="audio-lines"></i><b>MUSIC<br>PLAYER</b><small>YOUR MUSIC, YOUR FLOW</small></span></span><span class="gallery-caption"><b>05 / Music Player</b><small>Python desktop audio player</small></span></button>
+        </div>
+        <div class="gallery-hud"><span><i class="hud-dot"></i> INTERACTIVE PROJECT ARCHIVE</span><span id="galleryCounter">01 / 05</span></div>
+        <div class="gallery-controls"><button id="galleryPrev" aria-label="Previous project"><i data-lucide="arrow-left"></i></button><button id="galleryNext" aria-label="Next project"><i data-lucide="arrow-right"></i></button></div>
+        <p class="gallery-hint">DRAG TO EXPLORE <span>·</span> CLICK A FRAME TO INSPECT</p>
+      </div>
+      <div class="project-detail container" id="projectDetail" aria-live="polite">
+        <div class="detail-meta"><span class="section-kicker" id="detailIndex">PROJECT 01 / 05</span><span class="detail-line"></span><span class="detail-status">SELECTED PROJECT</span></div>
+        <div class="detail-grid"><div><h3 id="detailTitle">EventSphere</h3><p id="detailDescription">A cloud-native event discovery and ticketing platform with role-based access, QR tickets, and deployment tooling.</p></div><div><h4>KEY FEATURES</h4><ul id="detailFeatures"></ul><h4>TECH STACK</h4><div class="tech-row" id="detailTech"></div><a class="text-link" id="detailLink" href="https://github.com/Tadisetty-Mohithsai" target="_blank" rel="noreferrer">Open GitHub profile <i data-lucide="github"></i></a></div></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container">
+        <div class="section-heading"><p class="section-kicker">04 / EDUCATION</p><h2>Where I'm <span class="gradient-text">learning.</span></h2></div>
+        <div class="education-card"><div class="edu-icon"><i data-lucide="graduation-cap"></i></div><div class="edu-main"><p class="section-kicker">BACHELOR'S DEGREE · 2024—2028</p><h3>Koneru Lakshmaiah Education Foundation</h3><p>Bachelor of Technology (B.Tech) — Computer Science and Engineering</p></div><div class="cgpa"><strong>8.33</strong><span>CGPA</span></div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="beyond">
+      <div class="section-heading"><p class="section-kicker">05 / BEYOND THE CODE</p><h2>What keeps me <span class="gradient-text">inspired.</span></h2></div>
+      <div class="interest-grid"><div><i data-lucide="brain"></i><span>Problem solving</span></div><div><i data-lucide="book-open"></i><span>Anime & manga</span></div><div><i data-lucide="gamepad-2"></i><span>Gaming</span></div><div><i data-lucide="headphones"></i><span>Music</span></div><div><i data-lucide="users"></i><span>Team collaboration</span></div><div><i data-lucide="zap"></i><span>Continuous learning</span></div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><p class="section-kicker">06 / CONTACT</p><h2>Have an opportunity<br>or an idea? <span class="gradient-text">Let's connect.</span></h2><p>I'm open to learning opportunities, internships, and conversations about software development.</p><a class="button button-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=2420030723cse%40gmail.com&su=Portfolio%20Enquiry%20-%20Mohith%20Sai&body=Hello%20Mohith%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20an%20opportunity.%0A%0ARegards%2C" target="_blank" rel="noopener noreferrer" aria-label="Compose an email to Mohith Sai">Send an email <i data-lucide="send"></i></a><div class="contact-details"><a href="mailto:2420030723cse@gmail.com"><i data-lucide="mail"></i> 2420030723cse@gmail.com</a><a href="tel:+919030926700"><i data-lucide="phone"></i> +91 9030926700</a><span><i data-lucide="map-pin"></i> Hyderabad, Telangana</span></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">M</span><span>mohith<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity. © <span id="year"></span> Tadisetty Mohith Sai</p><a href="https://github.com/Tadisetty-Mohithsai" target="_blank" rel="noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
